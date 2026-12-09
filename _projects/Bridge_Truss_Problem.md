@@ -74,11 +74,24 @@ Square hollow cross sections were selected as they distribute material away from
 
 | Member Group | Members | Cross Section (mm) | Area (mm²) |
 | --- | --- | --- | ---: |
-| Inclined end posts | AB, JL | 40 × 40 × 3 | 444 |
+| Inclined end members | AB, JL | 40 × 40 × 3 | 444 |
 | Top members | BD, DF, FH, HJ | 40 × 40 × 3 | 444 |
 | Bottom members | AC, CE, EG, GI, IK, KL | 25 × 25 × 3 | 264 |
 | Vertical members | BC, DE, FG, HI, JK | 25 × 25 × 3 | 264 |
 | Interior diagonals | BE, DG, GH, IJ | 25 × 25 × 3 | 264 |
 
+## Bridge Weight 
+Mass of the members were calculated using cross sectional area, length, and the density of the structural steel given in the material properties table. 
+
+![weight]({{ "/assets/images/weight.png" | relative_url }})
+
+| Member Group | Quantity | Length (m) | Mass per Member (kg) | Total Mass (kg) |
+| --- | ---: | ---: | ---: | ---: |
+| Bottom chords | 6 | 2.000 | 4.150 | 24.900 |
+| Top chords | 4 | 2.000 | 6.980 | 27.919 |
+| Inclined end posts | 2 | 3.202 | 11.173 | 22.346 |
+| Vertical members | 5 | 2.500 | 5.188 | 25.938 |
+| Interior diagonals | 4 | 3.202 | 6.643 | 26.573 |
+| **Total per truss** | **21** | | | **127.677** |
 
 ## Final Design
