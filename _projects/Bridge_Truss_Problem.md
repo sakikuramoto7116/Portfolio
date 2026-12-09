@@ -64,8 +64,8 @@ The bottom members and interior diagonals experience tension, while the top memb
 ## Material and Cross-Section Selection
 ### Material choice
 ![Material Properties]({{ "/assets/images/properties.png" | relative_url }})
-Five potential materials were considered for the proposed truss based on the material properties tabled provided by ENGRD 2020. Materials were compared between density, yield strength, and the Young's modulus.
+Five potential materials were considered for the proposed truss based on the material properties table provided by ENGRD 2020. Materials were compared based on density, yield strength, and Young's modulus. Although aluminum has the lowest density, it has relatively low yield strength. Brass and bronze have higher densities, which is not ideal for lightweight design. From the cost perspective, although titanium offers high strength with low density, it is more expensive. 
 
-
+Out of these materials, structural steel was selected because it had the highest Young's modulus among the five materials and had sufficient yield strength. 
 
 ## Final Design
