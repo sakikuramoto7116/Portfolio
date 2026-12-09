@@ -133,4 +133,6 @@ Since the initial member-force analysis above only accounted for pedestrian load
 | EG, GI | 8.000 | 8.711 | Tension |
 | FG | 0.000 | -0.094 | Compression |
 
+Including the self-weight of the members increased the magnitude of internal forces on the truss. Now, these values of the updated forces will be used to account for final stress, FOS, deflection, and buckling considerations. 
+
 ## Final Design
