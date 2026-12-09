@@ -39,6 +39,8 @@ Since the bridge has two symmetrical longitudinal trusses, the total pedestrian 
 ![FBD Truss]({{ "/assets/images/FBD-truss.jpg" | relative_url }})
 
 ## Member-Force Analysis
+### Method of Joints
+
 
 ## Stress Analysis and Factor of Safety
 
