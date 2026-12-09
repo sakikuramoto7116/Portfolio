@@ -117,7 +117,7 @@ Since the initial member-force analysis above only accounted for pedestrian load
 ### 5.3 Updated Member-Force Analysis
 
 
-![updated]({{ "/assets/images/update-joint.jpg" | relative_url }})
+![updated]({{ "/assets/images/update-joint.png" | relative_url }})
 
 | Members | Initial Force (kN) | Final Force (kN) | Behavior |
 | --- | ---: | ---: | --- |
