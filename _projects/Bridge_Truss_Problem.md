@@ -64,5 +64,8 @@ The bottom members and interior diagonals experience tension, while the top memb
 ## Material and Cross-Section Selection
 ### Material choice
 ![Material Properties]({{ "/assets/images/properties.png" | relative_url }})
+Five potential materials were considered for the proposed truss based on the material properties tabled provided by ENGRD 2020. Materials were compared between density, yield strength, and the Young's modulus.
+
+
 
 ## Final Design
