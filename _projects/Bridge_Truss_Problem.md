@@ -35,6 +35,7 @@ The bridge has a Pratt truss configuration, made up of six panels that are 2m lo
 ## Free Body Diagrams and Support Reactions
 ### Loading Conditions
 Since the bridge has two symmetrical longitudinal trusses, the total pedestrian load (30kN) is distributed equally between them. Loading conditions and support reactions were determined using equilibrium analysis. 
+![FBD Work]({{ "/assets/images/work-1.jpg" | relative_url }})
 ![FBD Truss]({{ "/assets/images/FBD-truss.jpg" | relative_url }})
 
 ## Member-Force Analysis
