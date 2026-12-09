@@ -95,7 +95,10 @@ Mass of the members were calculated using cross sectional area, length, and the 
 | Inclined end posts | 2 | 3.202 | 11.173 | 22.346 |
 | Vertical members | 5 | 2.500 | 5.188 | 25.938 |
 | Interior diagonals | 4 | 3.202 | 6.643 | 26.573 |
-| **Total per truss** | **21** | | | **127.677** |
+| **Total per truss** | **21** | — | — | **127.677** |
+| **Total for both trusses** | **42** | — | — | **255.35** |
+
+Since the bridge has two identical longitudinal trusses, the combined structural mass is 255.35 kg. 
 
 ### 5.2 Pedestrian Weight and Truss Design
 Since the initial member-force analysis above only accounted for pedestrian loading and not the weight of the self-weight, an updated force analysis was conducted.  
@@ -135,7 +138,7 @@ Since the initial member-force analysis above only accounted for pedestrian load
 
 Including the self-weight of the members increased the magnitude of internal forces on the truss. Now, these values of the updated forces will be used to account for final stress, FOS, deflection, and buckling considerations. 
 
-## 6 Stress Analysis, Factor of Safety, Deflection
+## 6. Stress Analysis, Factor of Safety, Deflection
 
 ### 6.1 Axial Stress Analysis
 
