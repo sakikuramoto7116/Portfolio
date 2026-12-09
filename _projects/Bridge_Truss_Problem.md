@@ -59,6 +59,10 @@ Since the bridge has two symmetrical longitudinal trusses, the total pedestrian 
 | EG, GI | 8.000 | Tension |
 | FG | 0.000 | Zero-force member |
 
-## Stress Analysis and Factor of Safety
+The bottom members and interior diagonals experience tension, while the top members and inclined members experience compression. The largest compressive forces are in members DH and FH, at 9.0 kN. The largest tensile forces are in members EG and GI, at 8.0 kN. Based on these results, larger cross sections for the main compression members are needed to reduce the risk of buckling. The remaining members would have a smaller cross-section to minimize structural weight.
+
+## Material and Cross-Section Selection
+### Material choice
+
 
 ## Final Design
