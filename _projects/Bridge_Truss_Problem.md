@@ -141,7 +141,7 @@ Including the self-weight of the members increased the magnitude of internal for
 
 ![FOS]({{ "/assets/images/FOS.png" | relative_url }})
 
-| Members | Force (kN) | Area (mm²) | Stress Magnitude (MPa) | Yield FS |
+| Members | Force (kN) | Area (mm²) | Stress Magnitude (MPa) | Yield FOS |
 | --- | ---: | ---: | ---: | ---: |
 | AB, JL | -8.710 | 444 | 19.62 | 12.74 |
 | AC, KL | 5.441 | 264 | 20.61 | 12.13 |
@@ -163,7 +163,7 @@ Additional buckling analysis was performed on the truss's compressed members.
 ![buckle]({{ "/assets/images/buckling.jpg" | relative_url }})
 
 
-| Compression Members | Critical Buckling Load (kN) | Buckling FS |
+| Compression Members | Buckling Load (kN) | Buckling FOS |
 | --- | ---: | ---: |
 | AB, JL | 19.638 | 2.25 |
 | BD, HJ | 50.321 | 5.78 |
@@ -201,8 +201,6 @@ The calculated midpoint deflection is 2.716 mm, which is lower than the requirem
 
 ![final]({{ "/assets/images/Final.png" | relative_url }})
 
-
-
 ### 7.1 Final Design Specifications
 
 | Parameter | Requirement | Final Design |
@@ -218,3 +216,11 @@ The calculated midpoint deflection is 2.716 mm, which is lower than the requirem
 
 
 ## Conclusion
+
+The final proposed bridge has two parallel Pratt trusses that are 12 meters long, 2.5 meters high, and 2 meters wide. Structural steel was chosen for its strength in yield and lower density. Two different square hollow sections were used to mitigate compressive forces on the top members of the truss. The design has a mass of 255.35 kg, minimum factor of safety of 2.25 mm, and maximum vertical deflection of 2.72 mm. 
+
+Further improvements include evaluating alterantive materials with stronger yield strength, investigate joint strength, and other environmental loading conditions. 
+
+All images were created in google slide: https://docs.google.com/presentation/d/1sxKW1El4lk1nFSYVGhOSvAc-Z1SsR01TKjW2zG6NJhU/edit?usp=sharing
+
+
