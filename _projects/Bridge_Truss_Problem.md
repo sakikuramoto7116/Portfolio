@@ -199,8 +199,12 @@ The calculated midpoint deflection is 2.716 mm, which is lower than the requirem
 
 ## 7. Final Design
 
+![final]({{ "/assets/images/Final.png" | relative_url }})
+
+
 
 ### 7.1 Final Design Specifications
+
 | Parameter | Requirement | Final Design |
 | --- | --- | --- |
 | Bridge span | 12 m | 12 m |
@@ -211,3 +215,6 @@ The calculated midpoint deflection is 2.716 mm, which is lower than the requirem
 | Maximum vertical deflection | 25 mm | 2.72 mm |
 | Longitudinal truss mass | Minimize | 255.35 kg |
 | Material | Appropriate selection | Structural steel |
+
+
+## Conclusion
