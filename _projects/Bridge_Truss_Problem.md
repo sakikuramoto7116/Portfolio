@@ -135,4 +135,29 @@ Since the initial member-force analysis above only accounted for pedestrian load
 
 Including the self-weight of the members increased the magnitude of internal forces on the truss. Now, these values of the updated forces will be used to account for final stress, FOS, deflection, and buckling considerations. 
 
+## 6 Stress Analysis, Factor of Safety, Deflection
+
+![FOS]({{ "/assets/images/FOS.jpg" | relative_url }})
+
+| Members | Force (kN) | Area (mm²) | Stress Magnitude (MPa) | Yield FS |
+| --- | ---: | ---: | ---: | ---: |
+| AB, JL | -8.710 | 444 | 19.62 | 12.74 |
+| AC, KL | 5.441 | 264 | 20.61 | 12.13 |
+| BC, JK | 2.566 | 264 | 9.72 | 25.72 |
+| BD, HJ | -8.711 | 444 | 19.62 | 12.74 |
+| BE, IJ | 5.235 | 264 | 19.83 | 12.61 |
+| CE, IK | 5.441 | 264 | 20.61 | 12.13 |
+| DE, HI | -1.489 | 264 | 5.64 | 44.32 |
+| DF, FH | -9.801 | 444 | 22.07 | 11.33 |
+| DG, GH | 1.745 | 264 | 6.61 | 37.82 |
+| EG, GI | 8.711 | 264 | 33.00 | 7.58 |
+| FG | -0.094 | 264 | 0.36 | 702.76 |
+
+
+### 6.1 Axial Stress Analysis
+
+### 6.2 Buckling Analysis
+
+### 6.3 Deflection Analysis
+
 ## Final Design
