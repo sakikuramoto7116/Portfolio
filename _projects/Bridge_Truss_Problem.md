@@ -40,7 +40,10 @@ Since the bridge has two symmetrical longitudinal trusses, the total pedestrian 
 
 ## Member-Force Analysis
 ### Method of Joints
+
 ![Joints]({{ "/assets/images/work-2.jpg" | relative_url }})
+
+### Initial Member-Force Results
 
 | Members | Force (kN) | Behavior |
 | --- | ---: | --- |
