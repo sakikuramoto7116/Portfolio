@@ -96,4 +96,17 @@ Mass of the members were calculated using cross sectional area, length, and the 
 | Interior diagonals | 4 | 3.202 | 6.643 | 26.573 |
 | **Total per truss** | **21** | | | **127.677** |
 
+## Pedestrian Weight and Truss Design
+Since the initial member-force analysis above only accounted for pedestrian loading and not the weight of the self-weight, an updated force analysis was conducted.  
+
+| Joints | Pedestrian Load (kN) | Self-Weight (kN) | Total Load (kN) |
+| --- | ---: | ---: | ---: |
+| A, L | 1.250 | 0.0752 | 1.3252 |
+| B, J | 0.000 | 0.1471 | 0.1471 |
+| C, K | 2.500 | 0.0662 | 2.5662 |
+| D, H | 0.000 | 0.1265 | 0.1265 |
+| E, I | 2.500 | 0.0987 | 2.5987 |
+| F | 0.000 | 0.0939 | 0.0939 |
+| G | 2.500 | 0.1313 | 2.6313 |
+
 ## Final Design
