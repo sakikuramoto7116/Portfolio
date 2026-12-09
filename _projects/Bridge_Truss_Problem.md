@@ -114,4 +114,23 @@ Since the initial member-force analysis above only accounted for pedestrian load
 
 ![updated]({{ "/assets/images/updated.png" | relative_url }})
 
+### 5.3 Updated Member-Force Analysis
+
+
+![updated]({{ "/assets/images/update-joint.jpg" | relative_url }})
+
+| Members | Initial Force (kN) | Final Force (kN) | Behavior |
+| --- | ---: | ---: | --- |
+| AB, JL | -8.004 | -8.710 | Compression |
+| AC, KL | 5.000 | 5.441 | Tension |
+| BC, JK | 2.500 | 2.566 | Tension |
+| BD, HJ | -8.000 | -8.711 | Compression |
+| BE, IJ | 4.802 | 5.235 | Tension |
+| CE, IK | 5.000 | 5.441 | Tension |
+| DE, HI | -1.250 | -1.489 | Compression |
+| DF, FH | -9.000 | -9.801 | Compression |
+| DG, GH | 1.601 | 1.745 | Tension |
+| EG, GI | 8.000 | 8.711 | Tension |
+| FG | 0.000 | -0.094 | Compression |
+
 ## Final Design
