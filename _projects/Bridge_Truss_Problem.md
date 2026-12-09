@@ -28,6 +28,8 @@ The main objectives were to design a bridge that meets the factor of safety and 
 ### Initial Design Sketches
 ![Initial sketches]({{ "/assets/images/initial-sketches.jpg" | relative_url }})
 
+### Selected Truss Geometry
+The bridge has a Pratt truss configuration, made up of six panels that are 2m long. The bridge height is 2.5m. A pin support is located at point A and a roller support at point L.
 ![Pratt truss geometry]({{ "/assets/images/pratt-truss.jpg" | relative_url }})
 
 ## Free Body Diagrams
