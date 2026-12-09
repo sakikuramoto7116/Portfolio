@@ -24,26 +24,26 @@ The main objectives were to design a bridge that meets the factor of safety and 
 | Support conditions | Pin and roller |
 | Structural configuration | Planar, pin-jointed truss |
 
-## Initial Sketches and Geometry
-### Initial Design Sketches
+## 1. Initial Sketches and Geometry
+### 1.1 Initial Design Sketches
 ![Initial sketches]({{ "/assets/images/initial-sketches.jpg" | relative_url }})
 
-### Selected Truss Geometry
+### 1.2 Selected Truss Geometry
 The bridge has a Pratt truss configuration, made up of six panels that are 2m long. The bridge height is 2.5m. A pin support is located at point A and a roller support at point L.
 ![Pratt truss geometry]({{ "/assets/images/pratt-truss.jpg" | relative_url }})
 
-## Free Body Diagrams and Support Reactions
-### Loading Conditions
+## 2 Free Body Diagrams and Support Reactions
+### 2.1 Loading Conditions
 Since the bridge has two symmetrical longitudinal trusses, the total pedestrian load (30kN) is distributed equally between them. Loading conditions and support reactions were determined using equilibrium analysis. 
 ![FBD Work]({{ "/assets/images/work-1.jpg" | relative_url }})
 ![FBD Truss]({{ "/assets/images/FBD-truss.jpg" | relative_url }})
 
-## Member-Force Analysis
-### Method of Joints
+## 3. Member-Force Analysis
+### 3.1 Method of Joints
 
 ![Joints]({{ "/assets/images/work-2.jpg" | relative_url }})
 
-### Initial Member-Force Results
+### 3.2 Initial Member-Force Results
 
 | Members | Force (kN) | Behavior |
 | --- | ---: | --- |
@@ -61,14 +61,14 @@ Since the bridge has two symmetrical longitudinal trusses, the total pedestrian 
 
 The bottom members and interior diagonals experience tension, while the top members and inclined members experience compression. The largest compressive forces are in members DH and FH, at 9.0 kN. The largest tensile forces are in members EG and GI, at 8.0 kN. Based on these results, larger cross sections for the main compression members are needed to reduce the risk of buckling. The remaining members would have a smaller cross-section to minimize structural weight.
 
-## Material and Cross-Section Selection
-### Material choice
+## 4. Material and Cross-Section Selection
+### 4.1 Material choice
 ![Material Properties]({{ "/assets/images/properties.png" | relative_url }})
 Five potential materials were considered for the proposed truss based on the material properties table provided by ENGRD 2020. Materials were compared based on density, yield strength, and Young's modulus. Although aluminum has the lowest density, it has relatively low yield strength. Brass and bronze have higher densities, which is not ideal for lightweight design. From the cost perspective, although titanium offers high strength with low density, it is more expensive. 
 
 Among these materials, structural steel was selected because it had the highest Young's modulus and sufficient yield strength. 
 
-### Cross-Section Selection
+### 4.2 ross-Section Selection
 Square hollow cross sections were selected as they distribute material away from the centroid. Using the results from the initial member-force analysis, larger cross sections were assigned to the top members and inclined end members as they experience high compressive forces. 
 ![Cross section]({{ "/assets/images/cross-section.png" | relative_url }})
 
@@ -82,7 +82,8 @@ Square hollow cross sections were selected as they distribute material away from
 | Vertical members | BC, DE, FG, HI, JK | 25 × 25 × 3 | 264 |
 | Interior diagonals | BE, DG, GH, IJ | 25 × 25 × 3 | 264 |
 
-## Bridge Weight 
+## 5. Structural Mass and Weight
+### 5.1 Bridge Weight 
 Mass of the members were calculated using cross sectional area, length, and the density of the structural steel given in the material properties table. 
 
 ![weight]({{ "/assets/images/weight.png" | relative_url }})
@@ -96,7 +97,7 @@ Mass of the members were calculated using cross sectional area, length, and the 
 | Interior diagonals | 4 | 3.202 | 6.643 | 26.573 |
 | **Total per truss** | **21** | | | **127.677** |
 
-## Pedestrian Weight and Truss Design
+### 5.2 Pedestrian Weight and Truss Design
 Since the initial member-force analysis above only accounted for pedestrian loading and not the weight of the self-weight, an updated force analysis was conducted.  
 
 ![calc]({{ "/assets/images/updated-calc.png" | relative_url }})
