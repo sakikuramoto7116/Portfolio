@@ -181,4 +181,20 @@ Lastly, I conducted a unit-load method to calculate the vertical deflection at t
 
 
 
+| Members | Actual Force (kN) | Virtual Force Coefficient | Combined Contribution (mm) |
+| --- | ---: | ---: | ---: |
+| AB, JL | -8.710 | -0.6403 | 0.40214 |
+| AC, KL | 5.441 | 0.4000 | 0.16488 |
+| BC, JK | 2.566 | 0.0000 | 0.00000 |
+| BD, HJ | -8.711 | -0.8000 | 0.31392 |
+| BE, IJ | 5.235 | 0.6403 | 0.40650 |
+| CE, IK | 5.441 | 0.4000 | 0.16488 |
+| DE, HI | -1.489 | -0.5000 | 0.07051 |
+| DF, FH | -9.801 | -1.2000 | 0.52980 |
+| DG, GH | 1.745 | 0.6403 | 0.13550 |
+| EG, GI | 8.711 | 0.8000 | 0.52795 |
+| FG | -0.094 | 0.0000 | 0.00000 |
+| **Total** | | | **2.71607** |
+
+
 ## Final Design
