@@ -72,7 +72,7 @@ Among these materials, structural steel was selected because it had the highest 
 Square hollow cross sections were selected as they distribute material away from the centroid. Using the results from the initial member-force analysis, larger cross sections were assigned to the top members and inclined end members as they experience high compressive forces. 
 ![Cross section]({{ "/assets/images/cross-section.png" | relative_url }})
 
-![weight]({{ "/assets/images/weight.png" | relative_url }})
+![work3]({{ "/assets/images/work3.png" | relative_url }})
 
 | Member Group | Members | Cross Section (mm) | Area (mm²) |
 | --- | --- | --- | ---: |
