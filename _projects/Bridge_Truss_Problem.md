@@ -32,7 +32,10 @@ The main objectives were to design a bridge that meets the factor of safety and 
 The bridge has a Pratt truss configuration, made up of six panels that are 2m long. The bridge height is 2.5m. A pin support is located at point A and a roller support at point L.
 ![Pratt truss geometry]({{ "/assets/images/pratt-truss.jpg" | relative_url }})
 
-## Free Body Diagrams
+## Free Body Diagrams and Support Reactions
+### Loading Conditions
+Since the bridge has two symmetrical longitudinal trusses, the total pedestrian load (30kN) is distributed equally between them. Loading conditions and support reactions were determined using equilibrium analysis. 
+
 
 ## Member-Force Analysis
 
