@@ -54,6 +54,7 @@ Since the bridge has two symmetrical longitudinal trusses, the total pedestrian 
 | DG, GH | 1.601 | Tension |
 | EG, GI | 8.000 | Tension |
 | FG | 0.000 | Zero-force member |
+
 ## Stress Analysis and Factor of Safety
 
 ## Final Design
