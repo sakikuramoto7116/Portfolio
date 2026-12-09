@@ -180,7 +180,6 @@ Lastly, I conducted a unit-load method to calculate the vertical deflection at t
 ![deflect]({{ "/assets/images/work4.jpg" | relative_url }})
 
 
-
 | Members | Actual Force (kN) | Virtual Force Coefficient | Combined Contribution (mm) |
 | --- | ---: | ---: | ---: |
 | AB, JL | -8.710 | -0.6403 | 0.40214 |
@@ -196,5 +195,19 @@ Lastly, I conducted a unit-load method to calculate the vertical deflection at t
 | FG | -0.094 | 0.0000 | 0.00000 |
 | **Total** | | | **2.71607** |
 
+The calculated midpoint deflection is 2.716 mm, which is lower than the requirement of 25 mm. Hence, the selected material and the dimensions provide enough stability. 
 
-## Final Design
+## 7. Final Design
+
+
+### 7.1 Final Design Specifications
+| Parameter | Requirement | Final Design |
+| --- | --- | --- |
+| Bridge span | 12 m | 12 m |
+| Truss height | 2–3 m | 2.5 m |
+| Bridge width | 2 m | 2 m |
+| Pedestrian load | 30 kN | 30 kN |
+| Minimum factor of safety | 2.0 | 2.25 |
+| Maximum vertical deflection | 25 mm | 2.72 mm |
+| Longitudinal truss mass | Minimize | 255.35 kg |
+| Material | Appropriate selection | Structural steel |
