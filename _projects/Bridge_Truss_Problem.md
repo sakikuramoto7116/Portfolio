@@ -177,7 +177,7 @@ The members have high factors of safety against yielding. However, the inclined 
 
 Lastly, I conducted a unit-load method to calculate the vertical deflection at the midpoint of the bridge. A virtual unit load of 1N was applied at joint G. 
 
-![deflect]({{ "/assets/images/deflect.png" | relative_url }})
+![deflect]({{ "/assets/images/work4.jpg" | relative_url }})
 
 
 
