@@ -25,7 +25,7 @@ The main objectives were to design a bridge that meets the factor of safety and 
 
 ## Initial Sketches and Geometry
 ### Initial Design Sketches
-![Initial sketches]({{ "/assets/images/initial-sketches.jpg" | relative_url }})
+![Initial sketch]({{ "/assets/images/initial-sketch.jpg" | relative_url }})
 
 
 ## Free Body Diagrams
