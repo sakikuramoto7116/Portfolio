@@ -137,7 +137,7 @@ Including the self-weight of the members increased the magnitude of internal for
 
 ## 6 Stress Analysis, Factor of Safety, Deflection
 
-![FOS]({{ "/assets/images/FOS.jpg" | relative_url }})
+![FOS]({{ "/assets/images/FOS.png" | relative_url }})
 
 | Members | Force (kN) | Area (mm²) | Stress Magnitude (MPa) | Yield FS |
 | --- | ---: | ---: | ---: | ---: |
