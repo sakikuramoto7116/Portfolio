@@ -99,6 +99,8 @@ Mass of the members were calculated using cross sectional area, length, and the 
 ## Pedestrian Weight and Truss Design
 Since the initial member-force analysis above only accounted for pedestrian loading and not the weight of the self-weight, an updated force analysis was conducted.  
 
+![calc]({{ "/assets/images/updated-calc.png" | relative_url }})
+
 | Joints | Pedestrian Load (kN) | Self-Weight (kN) | Total Load (kN) |
 | --- | ---: | ---: | ---: |
 | A, L | 1.250 | 0.0752 | 1.3252 |
@@ -108,5 +110,7 @@ Since the initial member-force analysis above only accounted for pedestrian load
 | E, I | 2.500 | 0.0987 | 2.5987 |
 | F | 0.000 | 0.0939 | 0.0939 |
 | G | 2.500 | 0.1313 | 2.6313 |
+
+![updated]({{ "/assets/images/updated.png" | relative_url }})
 
 ## Final Design
