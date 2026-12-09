@@ -100,7 +100,11 @@ Mass of the members were calculated using cross sectional area, length, and the 
 
 Since the bridge has two identical longitudinal trusses, the combined structural mass is 255.35 kg. 
 
-### 5.2 Pedestrian Weight and Truss Design
+### 5.2 Design Iterations
+
+Initially, the bridge design had identical cross sections throughout the truss for overall simplicity. If members were assigned to 40 x 40 x 3 mm square hollow cross sections, the combined mass of the two trusses would be approximately 360.91 kg. Taking into account the need to reduce structural weight and the larger cross sections needed for members more likely to be susceptible to buckling, I decided to have two different cross sections. Having some members as 40 x 40 x 3mm and 25 x 25 x 3mm, the total mass was reduced to 255.25kg. This is a mass reduction of around 29.3% while still satisfying the bridge structural requirements.
+
+### 5.3 Pedestrian Weight and Truss Design
 Since the initial member-force analysis above only accounted for pedestrian loading and not the weight of the self-weight, an updated force analysis was conducted.  
 
 ![calc]({{ "/assets/images/updated-calc.png" | relative_url }})
@@ -117,7 +121,7 @@ Since the initial member-force analysis above only accounted for pedestrian load
 
 ![updated]({{ "/assets/images/updated.png" | relative_url }})
 
-### 5.3 Updated Member-Force Analysis
+### 5.4 Updated Member-Force Analysis
 
 
 ![updated]({{ "/assets/images/update-joint.png" | relative_url }})
@@ -202,7 +206,7 @@ The calculated midpoint deflection is 2.716 mm, which is lower than the requirem
 
 ## 7. Final Design
 
-![final]({{ "/assets/images/Final.png" | relative_url }})
+![final]({{ "/assets/images/FIN.png" | relative_url }})
 
 ### 7.1 Final Design Specifications
 
