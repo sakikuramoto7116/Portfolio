@@ -24,7 +24,8 @@ The main objectives were to design a bridge that meets the factor of safety and 
 | Structural configuration | Planar, pin-jointed truss |
 
 ## Initial Sketches and Geometry
-### Initial design considerations
+### Initial Design Sketches
+![Initial sketches]({{ "/assets/images/initial-sketches.jpg" | relative_url }})
 
 
 ## Free Body Diagrams
