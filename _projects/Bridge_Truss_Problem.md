@@ -12,6 +12,7 @@ For my ENGRD 2020 Final Project, I was tasked with designing a lightweight pedes
 The main objectives were to design a bridge that meets the factor of safety and minimizes the total weight of the bridge while still meeting all of the requirements. A Pratt truss configuration was chosen for its efficient distribution of tensile and compressive forces.
 
 ## Design Objectives and Requirements
+
 | Parameter | Design Requirement |
 | --- | --- |
 | Bridge span | 12 m |
