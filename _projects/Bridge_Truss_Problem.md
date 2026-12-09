@@ -137,6 +137,8 @@ Including the self-weight of the members increased the magnitude of internal for
 
 ## 6 Stress Analysis, Factor of Safety, Deflection
 
+### 6.1 Axial Stress Analysis
+
 ![FOS]({{ "/assets/images/FOS.png" | relative_url }})
 
 | Members | Force (kN) | Area (mm²) | Stress Magnitude (MPa) | Yield FS |
@@ -153,11 +155,30 @@ Including the self-weight of the members increased the magnitude of internal for
 | EG, GI | 8.711 | 264 | 33.00 | 7.58 |
 | FG | -0.094 | 264 | 0.36 | 702.76 |
 
-
-### 6.1 Axial Stress Analysis
+The minimum factor of safety against yielding is 7.58, which is above the requirement of 2. All members satisfy the specified factor of safety requirement. 
 
 ### 6.2 Buckling Analysis
+Additional buckling analysis was performed on the truss's compressed members.
+
+![buckle]({{ "/assets/images/buckling.jpg" | relative_url }})
+
+
+| Compression Members | Critical Buckling Load (kN) | Buckling FS |
+| --- | ---: | ---: |
+| AB, JL | 19.638 | 2.25 |
+| BD, HJ | 50.321 | 5.78 |
+| DF, FH | 50.321 | 5.13 |
+| DE, HI | 6.851 | 4.60 |
+| FG | 6.851 | 72.95 |
+
+The members have high factors of safety against yielding. However, the inclined members AB and JL are more susceptible to buckling. The minimum calculated factor of safety is 2.25, which is above the minimum of 2.0. 
 
 ### 6.3 Deflection Analysis
+
+Lastly, I conducted a unit-load method to calculate the vertical deflection at the midpoint of the bridge. A virtual unit load of 1N was applied at joint G. 
+
+![deflect]({{ "/assets/images/deflect.png" | relative_url }})
+
+
 
 ## Final Design
