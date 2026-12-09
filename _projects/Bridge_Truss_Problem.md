@@ -7,7 +7,7 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/Sydney_Harbour_Bridge-16_October_2025.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
-## Executive Summary
+## Summary
 For my ENGRD 2020 Final Project, I was tasked with designing a lightweight pedestrian bridge across a narrow gorge in Ithaca, NY.
 The main objectives were to design a bridge that meets the factor of safety and minimizes the total weight of the bridge while still meeting all of the requirements. A Pratt truss configuration was chosen for its efficient distribution of tensile and compressive forces.
 
