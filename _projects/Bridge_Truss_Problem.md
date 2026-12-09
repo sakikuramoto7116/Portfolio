@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Bridge/Truss Problem
+title: Designing a Pedestrian Bridge in Ithaca
 description: Develop a suitable truss design for the Ithaca community
 technologies:
 featured: true   # change to true to always show this project on your home page
