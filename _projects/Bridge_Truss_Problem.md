@@ -70,7 +70,15 @@ Among these materials, structural steel was selected because it had the highest 
 
 ### Cross-Section Selection
 Square hollow cross sections were selected as they distribute material away from the centroid. Using the results from the initial member-force analysis, larger cross sections were assigned to the top members and inclined end members as they experience high compressive forces. 
+![Cross section]({{ "/assets/images/cross-section.png" | relative_url }})
 
+| Member Group | Members | Cross Section (mm) | Area (mm²) |
+| --- | --- | --- | ---: |
+| Inclined end posts | AB, JL | 40 × 40 × 3 | 444 |
+| Top members | BD, DF, FH, HJ | 40 × 40 × 3 | 444 |
+| Bottom members | AC, CE, EG, GI, IK, KL | 25 × 25 × 3 | 264 |
+| Vertical members | BC, DE, FG, HI, JK | 25 × 25 × 3 | 264 |
+| Interior diagonals | BE, DG, GH, IJ | 25 × 25 × 3 | 264 |
 
 
 ## Final Design
